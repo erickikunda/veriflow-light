@@ -1,0 +1,11 @@
+.git
+.venv
+.idea
+.pytest_cache
+.ruff_cache
+.cocoindex_code
+**/__pycache__
+.env
+.env.*
+work/*
+!work/container-inputs/

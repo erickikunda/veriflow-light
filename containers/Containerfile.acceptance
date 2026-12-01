@@ -1,0 +1,7 @@
+# Test layer only. The application image has no fixture sources.
+ARG BASE=veriflow-light:api
+FROM ${BASE}
+USER 0
+COPY scripts/validate_joern_pr_scan.py scripts/validate_pr_scan_languages.py /opt/veriflow/scripts/
+COPY tests/fixtures /opt/veriflow/tests/fixtures
+USER 1001:0

@@ -1,0 +1,164 @@
+{
+  "wheel_sha256": "3648808ed7cfa23a0b9485f5c6b68b9c2de7fa7c98694d4e5bb25f41d8373d8b",
+  "languages": {
+    "validation": {
+      "passed": true,
+      "image_id": "sha256:4a58bd5fb4151811ca5807d8268bb7df9774c449abe2c8133a8fe72862f1d581",
+      "architecture": "arm64",
+      "elapsed_seconds": 43.772,
+      "ocp_qualified": false,
+      "scope": "Local restricted Linux fixture validation",
+      "suite": "pr-scan-languages"
+    },
+    "cases": [
+      {
+        "language": "java",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "csharp",
+        "passed": true,
+        "state": "completed",
+        "candidates": 2,
+        "failure": null
+      },
+      {
+        "language": "python",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "javascript",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "typescript",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "go",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "rust",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "c",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      },
+      {
+        "language": "cpp",
+        "passed": true,
+        "state": "completed",
+        "candidates": 1,
+        "failure": null
+      }
+    ]
+  },
+  "api": {
+    "validation": {
+      "passed": true,
+      "image_id": "sha256:47bfbdb2c2a80f7910dcee7673ae5b2e2f11adb242f10e0ac1e586e69ed6310c",
+      "architecture": "arm64",
+      "elapsed_seconds": 9.847,
+      "ocp_qualified": false,
+      "scope": "Local restricted Linux fixture validation",
+      "suite": "pr-scan-api"
+    },
+    "cases": [
+      {
+        "name": "ready",
+        "passed": true,
+        "checks": {
+          "schema": true,
+          "joern_home": true,
+          "worker": true,
+          "token:github.acceptance.test": true
+        }
+      },
+      {
+        "name": "scan-with-comment",
+        "passed": true,
+        "seconds": 6.074,
+        "timing": {
+          "acquire": 0.012,
+          "export": 0.005,
+          "import": 0.009,
+          "llm_discovery": 0.0,
+          "scan": 5.639,
+          "triage": 0.082
+        },
+        "comment_state": "posted"
+      },
+      {
+        "name": "same-head-reused",
+        "passed": true,
+        "tarballs": 1
+      },
+      {
+        "name": "unconfigured-host-refused",
+        "passed": true,
+        "code": {
+          "code": "invalid_pr_url",
+          "message": "pr_url names a GitHub host that is not configured",
+          "field": "pr_url"
+        }
+      },
+      {
+        "name": "usage",
+        "passed": true,
+        "totals": {
+          "runs": 2,
+          "reused_runs": 1,
+          "triage_calls": 1,
+          "discovery_calls": 0,
+          "cache_hits": 0,
+          "input_tokens": 100,
+          "output_tokens": 20,
+          "cached_input_tokens": 0,
+          "charged_micro_usd": 0
+        }
+      },
+      {
+        "name": "loopback-only-network",
+        "passed": true,
+        "interfaces": [
+          "erspan0",
+          "gre0",
+          "gretap0",
+          "ip6_vti0",
+          "ip6gre0",
+          "ip6tnl0",
+          "ip_vti0",
+          "lo",
+          "sit0",
+          "tunl0"
+        ],
+        "active": [
+          "lo"
+        ]
+      }
+    ]
+  }
+}
